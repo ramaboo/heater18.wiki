@@ -10,4 +10,5 @@
 |-----|----------|-------|------|
 | 3V3 | 3.3V Bus | Red ||
 | 5V0 | 5V Bus | Red ||
+| GPIO4 | DHT22 Data | Purple ||
 | GND | Ground| Black ||
